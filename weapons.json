@@ -1,0 +1,16 @@
+{
+  "source": "https://sonsoftheforestguide.com/best-weapons-tier-list",
+  "melee_stats": {
+    "Katana":          {"damage": 30, "stamina_per_swing": 8,  "damage_per_stamina": 3.75},
+    "Modern Axe":      {"damage": 30, "stamina_per_swing": 9,  "damage_per_stamina": 3.33},
+    "Firefighter Axe": {"damage": 35, "stamina_per_swing": 12, "damage_per_stamina": 2.92},
+    "Machete":         {"damage": 14}
+  },
+  "tiers": {
+    "S": ["Katana", "Rifle", "Shotgun"],
+    "A": ["Chainsaw", "Modern Axe", "Firefighter Axe", "Crossbow", "Compound Bow"],
+    "B": ["Machete", "Stun Baton", "Revolver", "Compact Pistol"],
+    "C": ["Crafted Spear", "Crafted Club", "Utility Knife", "Pickaxe", "Tactical Axe", "Stun Gun", "Slingshot"],
+    "D": ["Guitar", "Putter"]
+  }
+}
